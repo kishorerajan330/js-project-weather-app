@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Page layout */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; /* 🔑 IMPORTANT */
+  justify-content: center; /* align vertically */
+  align-items: center; /* center horizontally */
+  padding-top: 50px;
+  background: linear-gradient(to right, #74ebd5, #9face6);
+}
+
+/* Form styling */
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px; /* 🔑 space BELOW form */
+}
+
+.input {
+  padding: 10px;
+  width: 200px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #554eea;
+}
+
+/* Weather card */
+.weather.app {
+  background: white;
+  padding: 25px;
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Weather text */
+.name,
+.desc,
+.temp,
+.windSpeed {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #444;
+}
+
+.temp {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff5722;
+}
